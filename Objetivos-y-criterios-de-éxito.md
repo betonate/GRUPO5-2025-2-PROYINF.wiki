@@ -2,7 +2,7 @@
 **Criterio:**
 
 **Objetivo:**
-**Criterio**
+**Criterio:**
 
 **Objetivo:**
 **Criterio:**
