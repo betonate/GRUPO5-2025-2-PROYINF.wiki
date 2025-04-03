@@ -1,7 +1,7 @@
 # Wiki grupo 9
 Secciones de interes del proyecto:
 
-* Objetivos y criterios de éxito
+* [Objetivos y criterios de éxito] (Objetivos-y-criterios-de-éxito)
 
 * Actores relevantes y Diagrama de contexto
 
