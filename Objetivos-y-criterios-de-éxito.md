@@ -1,7 +1,8 @@
 **Objetivo:**
-Criterio:
-Objetivo:
-Criterio
+**Criterio:**
 
-Objetivo:
-Criterio:
+**Objetivo:**
+**Criterio**
+
+**Objetivo:**
+**Criterio:**
