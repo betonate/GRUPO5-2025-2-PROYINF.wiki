@@ -1,4 +1,4 @@
-**Objetivo:** sdfsdf 
+**Objetivo:** 
 **Criterio:**  
 
 **Objetivo:**  
