@@ -5,4 +5,4 @@ Secciones de interes del proyecto:
 
 * [Actores relevantes y Diagrama de contexto](Actores-relevantes-y-Diagrama-de-contexto)
 
-* Modelo de dominio
+* [Modelo de dominio](Modelo-de-dominio)
