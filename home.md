@@ -1,0 +1,8 @@
+# Wiki grupo 9
+Secciones de interes del proyecto:
+
+* Objetivos y criterios de éxito
+
+* Actores relevantes y Diagrama de contexto
+
+* Modelo de dominio
