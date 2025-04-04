@@ -7,5 +7,5 @@
 **Objetivo:** Permitir a los docentes tener un seguimiento de los avances de sus alumnos en los ensayos PAES.  
 **Criterio:** Los docentes pueden acceder a los resultados de los ensayos PAES de sus alumnos. 
 
-**Objetivo:**  Permitir a los profesores crear y gestionar ensayos.
+**Objetivo:**  Permitir a los profesores crear y gestionar ensayos.  
 **Criterio:**  Los profesores pueden crear ensayos con preguntas configurables.
