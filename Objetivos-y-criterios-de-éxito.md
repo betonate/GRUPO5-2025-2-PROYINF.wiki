@@ -8,7 +8,7 @@
 **Criterio:** Los docentes pueden acceder a los resultados de los ensayos PAES de sus alumnos. 
 
 **Objetivo:**  Permitir a los docentes crear y gestionar ensayos.  
-**Criterio:**  Los profesores pueden crear ensayos con preguntas configurables y clasificables.
+**Criterio:**  Los docentes pueden crear ensayos con preguntas configurables y clasificables.
 
 
 
