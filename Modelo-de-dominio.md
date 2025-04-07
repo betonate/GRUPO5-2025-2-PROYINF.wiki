@@ -1,3 +1,3 @@
 Diagrama del modelo de dominio:
 
-![image](uploads/3e612c268b8ad667986613d1119499ff/image.png){width=657 height=390}
+![image__1_](uploads/81577326108989125788ec720917527a/image__1_.png)
