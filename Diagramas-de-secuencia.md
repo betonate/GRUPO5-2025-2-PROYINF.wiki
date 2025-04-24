@@ -1,2 +1,2 @@
 ### Diagramas de secuencia:
-* Hola
+* HU01:
