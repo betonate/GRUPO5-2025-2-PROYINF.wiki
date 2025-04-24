@@ -1,2 +1,2 @@
-Diagramas de secuencia:
-* 
+### Diagramas de secuencia:
+* Hola
