@@ -1,4 +1,4 @@
 ### Diagramas de secuencia:
 * HU01:
 
-![image](uploads/881f5f0c3e7211e28efc2f03e971f0ca/image.png){width=456 height=488}
+![image](uploads/e34ee090f67acc8b072d4e75bc3c8c17/image.png){width=744 height=669}
