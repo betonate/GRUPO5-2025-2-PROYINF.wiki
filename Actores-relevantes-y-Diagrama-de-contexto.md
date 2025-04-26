@@ -1,8 +1,8 @@
 ### Actores Relevantes:
 * Estudiante: Realiza ensayos y revisa sus resultados.
 * Docente: Crea preguntas, diseña ensayos y accede a resultados del desempeño de sus propios alumnos.
-* Visualizador de Reportes: Accede a los resultados de los estudiantes.
+* Directivo: Accede a todos los resultados de los alumnos de todos los colegios.
 
 ### Diagrama de contexto:
 
-![Diagrama_de_Contexto_editado](uploads/cc78e1476a09266d2a41d0dc84dd3046/Diagrama_de_Contexto_editado.png)
+![Diagrama_de_contexto](uploads/1a0dd37e0a4ee08332ecc115de75d3fd/Diagrama_de_contexto.png)
