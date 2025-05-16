@@ -1,7 +1,8 @@
 ### Diagramas de secuencia:
 * HU01: El alumno selecciona un ensayo, lo realiza y obtiene su resultado.
 
-![image](uploads/e34ee090f67acc8b072d4e75bc3c8c17/image.png){width=744 height=669}
+![image](uploads/b2f0def23420c495cc2469ac34ae639c/image.png){width=768 height=411}
+![image](uploads/70167e606d3ee0e0ac62bb507f5f467e/image.png){width=753 height=411}
 
 * HU02: Docente crea un ensayo seleccionando preguntas desde un banco de preguntas a través de la interfaz de la página.
 
