@@ -5,4 +5,4 @@
 
 ### Diagrama de contexto:
 
-![Diagrama_de_contexto](uploads/1a0dd37e0a4ee08332ecc115de75d3fd/Diagrama_de_contexto.png)
+![Diagrama_de_contexto](uploads/f92b65d55c5dd9dd51e12c40fdbe83c4/Diagrama_de_contexto.png)
