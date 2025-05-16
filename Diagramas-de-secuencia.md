@@ -2,7 +2,7 @@
 * HU01: El alumno selecciona un ensayo, lo realiza y obtiene su resultado.
 
 ![image](uploads/b2f0def23420c495cc2469ac34ae639c/image.png){width=768 height=411}
-![image](uploads/70167e606d3ee0e0ac62bb507f5f467e/image.png){width=753 height=411}
+![image](uploads/ed38ccc6be6a73d156e5d8041241046f/image.png){width=768 height=411}
 
 * HU02: Docente crea un ensayo seleccionando preguntas desde un banco de preguntas a través de la interfaz de la página.
 
