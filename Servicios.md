@@ -1,7 +1,7 @@
 # API Preguntas
 Maneja todo lo relacionado con las preguntas de los ensayos. Esta API permite gestionar preguntas, crear ensayos y relacionar el contenido de manera estructurada.
 
-## Deficion de endpoints
+## Definición de endpoints
 
 1. `GET /preguntas/:materia`
 
@@ -30,6 +30,8 @@ Maneja todo lo relacionado con las preguntas de los ensayos. Esta API permite ge
        - Éxito (201): { id_pregunta: }  
        
        - Error (400): Si faltan campos o son inválidos
+
+3. `POST /ensayos
 
 
 
