@@ -26,6 +26,10 @@ Maneja todo lo relacionado con las preguntas de los ensayos. Esta API permite ge
           
        - dificultad entre 1-5   
 
+   - **Respuestas: **
+       - Éxito (201): { id_pregunta: }  
+       
+       - Error (400): Si faltan campos o son inválidos
 
 
 
