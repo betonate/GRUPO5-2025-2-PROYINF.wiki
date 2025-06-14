@@ -4,7 +4,7 @@ Maneja todo lo relacionado con las preguntas de los ensayos. Esta API permite ge
 ## Deficion de endpoints
 
 1. `GET /preguntas/:materia`
-- Obtiene las preguntas filtrado por materia.
+    - Obtiene las preguntas filtrado por materia.
 
 
 
