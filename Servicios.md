@@ -11,13 +11,13 @@ Maneja todo lo relacionado con las preguntas de los ensayos. Esta API permite ge
 2. `POST /preguntas`
 
     -  **Objetivo:** Añadir nuevas preguntas al sistema.
-    - **Datos requeridos:** {
-  "enunciado": "Texto de la pregunta",
-  "opcion_a": "Opción A",
-  "opcion_b": "Opción B",
-  "respuesta_correcta": "A",
-  "materia": "Matemáticas",
-  "dificultad": 
+    - **Datos requeridos:** {  
+  "enunciado": "Texto de la pregunta",  
+  "opcion_a": "Opción A",  
+  "opcion_b": "Opción B",  
+  "respuesta_correcta": "A",  
+  "materia": "Matemáticas",  
+  "dificultad":   
 }
 
 
