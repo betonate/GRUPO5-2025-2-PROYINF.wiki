@@ -26,12 +26,20 @@ Maneja todo lo relacionado con las preguntas de los ensayos. Esta API permite ge
           
        - dificultad entre 1-5   
 
-   - **Respuestas: **
+   - **Respuestas:**
        - Éxito (201): { id_pregunta: }  
        
        - Error (400): Si faltan campos o son inválidos
 
-3. `POST /ensayos
+3. `POST /ensayos`
+ 
+  -  **Objetivo:** Crear un nuevo ensayo usando preguntas existentes.  
+  - **Datos requeridos:**{  
+  "materia": "Historia",    
+  "tiempo_minutos": 90,  
+  "id_docente": "doc_456",  
+  "preguntas": [1, 3, 5]  // IDs de preguntas  
+}
 
 
 
