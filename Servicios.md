@@ -28,7 +28,7 @@ Maneja todo lo relacionado con las preguntas de los ensayos. Esta API permite ge
        - dificultad entre 1-5   
 
    - **Respuestas:**
-       - Éxito (201): { id_pregunta: }  
+       - Éxito (201): `{ id_pregunta: }`  
        
        - Error (400): Si faltan campos o son inválidos
 
@@ -46,7 +46,14 @@ Maneja todo lo relacionado con las preguntas de los ensayos. Esta API permite ge
    - **Proceso interno:**
       - Verifica que todas las preguntas existan  
       - Crea el registro del ensayo  
-      - Establece relaciones en la tabla Ensayo_Pregunta     
+      - Establece relaciones en la tabla `Ensayo_Pregunta` 
+          
+   - **Respuestas:**
+       - Éxito (201): `{ id_ensayo: }`
+       
+       - Error (404): Si algún ID de pregunta no existe
+
+
 
 
 
