@@ -33,8 +33,8 @@ Maneja todo lo relacionado con las preguntas de los ensayos. Esta API permite ge
 
 3. `POST /ensayos`
  
-    - **Objetivo:** Crear un nuevo ensayo usando preguntas existentes.    
-    - **Datos requeridos:** {    
+    - **Objetivo:** Crear un nuevo ensayo usando preguntas existentes.       
+    - **Datos requeridos:** {        
   "materia": "Historia",      
   "tiempo_minutos": 90,    
   "id_docente": "doc_456",    
