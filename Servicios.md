@@ -19,6 +19,12 @@ Maneja todo lo relacionado con las preguntas de los ensayos. Esta API permite ge
   "materia": "Matemáticas",  
   "dificultad":   
 }
+   - **Validaciones:** 
+     Campos obligatorios: enunciado, opcion_a, opcion_b,     respuesta_correcta, materia  
+
+respuesta_correcta debe ser A-E  
+
+dificultad entre 1-5  
 
 
 
