@@ -52,8 +52,27 @@ Maneja todo lo relacionado con las preguntas de los ensayos. Esta API permite ge
        - Éxito (201): `{ id_ensayo: }`
        
        - Error (404): Si algún ID de pregunta no existe
+       
+4. `GET /ensayos/{id_docente}`
+    
+    - **Objetivo:** Obtener todos los ensayos creados por un docente.
+    
+    - **Características:**
+         - Incluye las preguntas completas (no solo IDs) en la   respuesta
+         - Ordenado por fecha de creación
+         
+    - **Ejemplo de respuesta:** [{  
+  "id_ensayo": 789,  
+  "materia": "Historia",  
+  "preguntas": [  
+    { "id": 1, "enunciado": "¿Quién descubrió América?", ... },  
+    ...  
+  ]  
+}]  
+    - 
 
 
+        
 
 
 
