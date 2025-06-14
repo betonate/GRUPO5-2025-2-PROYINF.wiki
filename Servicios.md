@@ -6,8 +6,19 @@ Maneja todo lo relacionado con las preguntas de los ensayos. Esta API permite ge
 1. `GET /preguntas/:materia`
 
     -  **Objetivo:** Obtener las preguntas filtrado por materia.
-    - **Flujo:** Recibe el nombre de la materia como parámetro en la URL, luego consulta la base de datos por el campo materia, por ultimo devuelve un array con todas las preguntas disponibles
+    - **Flujo:** Recibe el nombre de la materia como parámetro en la URL, luego consulta la base de datos por el campo materia, por ultimo devuelve un array con todas las preguntas disponibles.
 
+2. `POST /preguntas`
+
+    -  **Objetivo:** Añadir nuevas preguntas al sistema.
+    - **Datos requeridos:** {
+  "enunciado": "Texto de la pregunta",
+  "opcion_a": "Opción A",
+  "opcion_b": "Opción B",
+  "respuesta_correcta": "A",
+  "materia": "Matemáticas",
+  "dificultad": 
+}
 
 
 
