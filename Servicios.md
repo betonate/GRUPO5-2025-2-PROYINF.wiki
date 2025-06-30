@@ -76,9 +76,9 @@ Maneja todo lo relacionado con las preguntas de los ensayos. Esta API permite ge
 Gestiona el almacenamiento y recuperación de las respuestas que entregan los estudiantes al rendir un ensayo. Permite registrar el resultado general (tiempo, fecha) y también las respuestas individuales de cada estudiante.
 
 ## Conexión a la base de datos
-Base de datos: BD09_RESPUESTASESTUDIANTES
-Tablas principales:  
-Resultado: guarda cada intento del estudiante (ensayo, fecha, duración).
+Base de datos: BD09_RESPUESTASESTUDIANTES  
+Tablas principales:   
+Resultado: guarda cada intento del estudiante (ensayo, fecha, duración).    
 
 Respuesta: guarda las respuestas individuales de ese intento.
 
