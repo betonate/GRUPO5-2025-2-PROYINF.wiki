@@ -170,16 +170,15 @@ Gestiona toda la información de los usuarios del sistema, incluyendo autenticac
 
 - **Ejemplo Datos:**
 
-```
+
 {
   "id_usuario": "doc123",
   "contrasena": "secreta"
 }
-```
+
 
 - **Respuesta Correcta:**
 
-```
 {
   "mensaje": "Login exitoso",
   "token": "..."
@@ -195,7 +194,6 @@ Gestiona toda la información de los usuarios del sistema, incluyendo autenticac
 
 - **Ejemplo Datos:**
 
-```json
 {
   "id_usuario": "est001",
   "nombre_completo": "Nombre Apellido",
@@ -216,15 +214,11 @@ Gestiona toda la información de los usuarios del sistema, incluyendo autenticac
 
 ### Ejemplo crear curso:
 
-```json
 {
   "id_curso": "2A",
   "nombre_display": "Segundo A",
   "id_institucion": "inst_001"
 }
-```
-
----
 
 ## Relaciones Usuario-Curso/Materia
 
@@ -235,8 +229,6 @@ Gestiona toda la información de los usuarios del sistema, incluyendo autenticac
 `POST /usuarios/materias`
 
 - Asignar una materia a un docente.
-
----
 
 ## Consultas avanzadas por usuario
 
