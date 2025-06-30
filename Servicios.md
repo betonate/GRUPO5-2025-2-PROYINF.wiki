@@ -144,14 +144,124 @@ Respuesta: guarda las respuestas individuales de ese intento.
   { "id_pregunta": 2, "respuesta_dada": "c" }  
 ]  
 
+# API Usuarios
+
+Gestiona toda la información de los usuarios del sistema, incluyendo autenticación, instituciones, cursos y materias. También permite la asignación de materias y cursos a docentes y estudiantes.
+
+---
+
+## Conexión a la base de datos
+
+- **Base de datos**: `BD09_USUARIOS`
+- **Tablas principales**:
+  - `Usuario`: información personal, rol, institución y contraseña hasheada.
+  - `Curso`, `Materia`, `Institucion`: entidades auxiliares.
+  - `Usuario_Curso`, `Docente_Materia`: relaciones entre usuarios y cursos/materias.
+
+---
+
+## Definición de endpoints
+
+## Autenticación
+
+`POST /login`
+
+- **Objetivo**: Validar credenciales y entregar JWT.
+
+- **Ejemplo Datos:**
+
+```
+{
+  "id_usuario": "doc123",
+  "contrasena": "secreta"
+}
+```
+
+- **Respuesta Correcta:**
+
+```
+{
+  "mensaje": "Login exitoso",
+  "token": "..."
+}
+
+## Gestión de Usuarios
+
+`GET /usuarios`
+
+- Devuelve todos los usuarios básicos del sistema.
+
+ `POST /usuarios`
+
+- **Ejemplo Datos:**
+
+```json
+{
+  "id_usuario": "est001",
+  "nombre_completo": "Nombre Apellido",
+  "contrasena": "1234",
+  "rol": "estudiante",
+  "id_institucion": "inst_001"
+}
+
+## Instituciones, Cursos y Materias
+
+`GET /materias`, `GET /cursos`
+
+- Devuelve todas las materias o cursos disponibles.
+
+ `POST /instituciones`, `POST /materias`, `POST /cursos`
+
+- Permite registrar nuevas entidades.
+
+### Ejemplo crear curso:
+
+```json
+{
+  "id_curso": "2A",
+  "nombre_display": "Segundo A",
+  "id_institucion": "inst_001"
+}
+```
+
+---
+
+## Relaciones Usuario-Curso/Materia
+
+`POST /usuarios/cursos`
+
+- Asignar un curso a un usuario.
+
+`POST /usuarios/materias`
+
+- Asignar una materia a un docente.
+
+---
+
+## Consultas avanzadas por usuario
+
+`GET /docentes/:id_docente/materias`
+
+- Devuelve las materias que enseña un docente.
+
+`GET /docentes/:id_docente/cursos`
+
+- Devuelve los cursos donde enseña el docente.
+
+`GET /estudiantes/:id_estudiante/cursos`
+
+- Devuelve cursos en los que está inscrito un estudiante.
+
+`GET /admin/all-user-details`
+
+- Devuelve todos los usuarios junto a:
+  - Cursos asignados (como estudiante/docente)
+  - Materias asignadas (si es docente)
+  - Agrupado por usuario
 
 
-        
 
 
-
-
-        
 
 
 
