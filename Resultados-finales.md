@@ -23,8 +23,8 @@ Documentación y pruebas básicas: Se elaboró documentación técnica para faci
 
 ## Cumplimiento de objetivos
 
-Como grupo, consideramos que el proyecto fue un éxito a medias. En los aspectos teóricos abordados por el ramo, fuimos competentes respecto a lo enseñado, comprendiendo el esquema de interacción entre las diferentes partes que componen el sistema y cómo debe conformarse.
+Como grupo, consideramos que el proyecto fue un éxito satisfactorio, pero pudiendo mejorar ciertos detalles. En los aspectos teóricos abordados por el ramo, fuimos competentes respecto a lo enseñado, comprendiendo el esquema de interacción entre las diferentes partes que componen el sistema y cómo debe conformarse.
 
 Sin embargo, para plasmar este conocimiento fue necesario aprender diversas tecnologías como React, API RESTful, Docker, entre otras. Esto provocó una ralentización significativa en el avance del proyecto, ya que, por la naturaleza de la universidad, el tiempo es escaso y el uso simultáneo de estas tecnologías demandó gran parte de él.
 
-Como equipo, creemos que, con una dedicación principal al proyecto —sin las responsabilidades ajenas a la asignatura—, este habría sido un éxito en su totalidad.
+Como equipo, creemos que, con una dedicación principal al proyecto —sin las responsabilidades ajenas a la asignatura—, este habría sido un éxito destacable.
