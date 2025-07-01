@@ -20,7 +20,6 @@ Documentación y pruebas básicas: Se elaboró documentación técnica para faci
 | Visualizar resultados de alumnos     |   HU3     | Visualización de resultados de alumnos para docentes       |
 | Crear preguntas     |   HU4  | Permitir a los docentes crear preguntas para el banco de preguntas       |
 | Directivos pueden ver resultados     |  HU5      | Visualizacion de resultados para directivos       |
-|        |        |        |
 
 ## Cumplimiento de objetivos
 
