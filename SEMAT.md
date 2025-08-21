@@ -1,6 +1,7 @@
 ## Alphas
 
 ### Stakeholders
+Estado:
 
 
 ### Opportunity
