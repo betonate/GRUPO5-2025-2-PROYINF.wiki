@@ -8,7 +8,7 @@ Estado:
 Estado:
 
 ### Software System
-Estado:
+Estado: Ready
 
 ### Work
 Estado:
