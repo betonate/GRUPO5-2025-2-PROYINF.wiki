@@ -29,7 +29,7 @@ Estado:
 
 | N° | Descripción riesgo  | Objetivo Afectado  | Impacto  | Probabilidad de ocurrencia  | Medidas de mitigación  | Estado del riesgo  |    Exposición  |
 | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
-|    1    |Si cambian el formato de la prueba el sitio queda desactualizado                |  Actualización de contenido      |        |        |        |        |        |
+|    1    |Si cambian el formato de la prueba el sitio queda desactualizado                |  Actualización de contenido      | Alto     |  Media      |        |        |        |
 |    2    |        |        |        |        |        |        |        |
 |    3    |        |        |        |        |        |        |        |
 |    4    |        |        |        |        |        |        |        |
