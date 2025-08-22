@@ -27,3 +27,11 @@ Estado:
 
 # Riesgos
 
+| N° | Descripción 
+riesgo | header | header | header | header | header | header |
+| ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
+|        |        |        |        |        |        |        |        |
+|        |        |        |        |        |        |        |        |
+|        |        |        |        |        |        |        |        |
+|        |        |        |        |        |        |        |        |
+|        |        |        |        |        |        |        |        |
