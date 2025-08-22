@@ -29,8 +29,8 @@ Estado:
 
 | N° | Descripción riesgo  | Objetivo Afectado  | Impacto  | Probabilidad de ocurrencia  | Medidas de mitigación  | Estado del riesgo  |    Exposición  |
 | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
-|        |        |        |        |        |        |        |        |
-|        |        |        |        |        |        |        |        |
-|        |        |        |        |        |        |        |        |
-|        |        |        |        |        |        |        |        |
-|        |        |        |        |        |        |        |        |
+|    1    |Si cambian el formato de la prueba el sitio queda desactualizado        |  hola      |        |        |        |        |        |
+|    2    |        |        |        |        |        |        |        |
+|    3    |        |        |        |        |        |        |        |
+|    4    |        |        |        |        |        |        |        |
+|    5   |        |        |        |        |        |        |        |
