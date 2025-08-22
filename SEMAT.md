@@ -123,8 +123,8 @@ Estado: **Bounded**
 
 | N° | Descripción riesgo  | Objetivo Afectado  | Impacto  | Probabilidad de ocurrencia  | Medidas de mitigación  | Estado del riesgo  |    Exposición  |
 | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
-|    1    |Si cambian el formato de la prueba el sitio queda desactualizado                |  Actualización de contenido      | Alto     |  Media      | Monitorear DEMRE, actualización continua         |   Activo y no mitigado      |   Alta     |
-|    2    |   Problemas de compatibilidad con dispositivos móviles     | Accesibilidad       |    Medio     |   Alta      |   Realizar pruebas de usabilidad en dispositivos móviles   | Activo y no mitigado    |  Media   |
+|    1    |Si cambian el formato de la prueba el sitio queda desactualizado                |  Actualización de contenido      | Alto     |  Media      | Monitorear DEMRE, actualización continua         |   Activo y no mitigado      |   Media Alta     |
+|    2    |   Problemas de compatibilidad con dispositivos móviles     | Accesibilidad       |    Medio     |   Alta      |   Realizar pruebas de usabilidad en dispositivos móviles   | Activo y no mitigado    |  Media Alta   |
 |    3    | Fallo en la base de datos que cause pérdida de resultados de ensayos       | Integridad de datos       |  Alto      |   Baja     | Respaldos periódicos       |   No activo     |    Media     |
 |    4    |        |        |        |        |        |        |        |
 |    5   |        |        |        |        |        |        |        |
