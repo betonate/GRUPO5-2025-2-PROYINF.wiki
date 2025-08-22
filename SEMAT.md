@@ -8,9 +8,9 @@ Estado: **Represented**
 - [x] **Key stakeholder groups represented**: Estos son Contacto y Desarrolladores
 - [x] **Responsibilities defined**: El contacto responderá dudas de los desarrolladores y explicara que es lo que quiere del software. Los desarrolladores transformarán estas necesidades del cliente en requisitos estructurados y harán código acorde a estos requisitos
 - [x] **Responsibilities agreed**: Contacto y Programadores aceptaron la responsabilidad
-- [x] **Representatives authorized**: El Contacto representa a Empresa de contacto Y Alumnos.
+- [x] **Representatives authorized**: El Contacto representa a Empresa de contacto Y Alumnos
 - [ ] **Collaboration approach agreed**: No ha sido posible ya que la comunicacion de momento esta interrumpida
-- [ ] **Way of working supported & respected**: Sin una forma de trabajar acordada no es posible completar este.
+- [ ] **Way of working supported & respected**: Sin una forma de trabajar acordada no es posible completar este
 
 ### Opportunity
 
@@ -23,30 +23,30 @@ Estado: **Viable**
 - [x] **Stakeholders’ needs established**: Contacto quiere que alumnos tengan buenos resultados en la PAES
 - [x] **Problems and root causes identified**: Falta de seguimiento de docentes hacia sus alumnos y de facilidades para practicar ensayos PAES
 - [x] **Need for a solution confirmed**: El mismo contacto afirma la necesidad de una solucion a traves del software
-- [x] **At least one solution proposed**: Se propuso el sistema para realizar prubas PAES a traves de la web.
+- [x] **At least one solution proposed**: Se propuso el sistema para realizar prubas PAES a traves de la web
 - [x] **Opportunity value quantified**: En el apartado de objetivos de la wiki se cuantifico el valor
-- [x] **Solution impact understood**: Facilitara las preparación de los alumnos para la prueba PAES, ademas del seguimiento del desempeño académico de los alumnos por parte de los docentes.
-- [x] **System value understood**: Al mejorar el desempeño de los alumnos en la PAES, los colegios del cliente tendrán mejor clasificación en los resultados PAES.
+- [x] **Solution impact understood**: Facilitara las preparación de los alumnos para la prueba PAES, ademas del seguimiento del desempeño académico de los alumnos por parte de los docentes
+- [x] **System value understood**: Al mejorar el desempeño de los alumnos en la PAES, los colegios del cliente tendrán mejor clasificación en los resultados PAES
 - [x] **Success criteria clear**: Estos se han definido en cada requisito
 - [x] **Outcomes clear and quantified**: Estos se establecieron en el apartado de objetivos en la wiki
 - [x] **Solution outlined**: A traves de los modelos y prototipos
 - [x] **Solution possible within constraints**: Se establece que es posible la solución con las restricciones del cliente
 - [ ] **Risks acceptable & manageable**: No se ha discutido los riesgos
 - [x] **Solution profitable**: El software desarrollado genera un beneficio para el cliente ya que ayudaria a los colegios que es participe y a los desarrolladores ya que es requisito para el ramo Desarrollo de software
-- [x] **Reasons to develop solution understood**: Todos tienen claras las razones de desarrollo.
+- [x] **Reasons to develop solution understood**: Todos tienen claras las razones de desarrollo
 - [ ] **Pursuit viable**: Ya se comenzó el desarrollo, pero en realidad para que sea viable se deberia analizar los riesgos y su manejo en primera instancia
 
 ### Software System
 
 Estado: **Architecture Selected**
 
-- [ ] **Architecture selection criteria agreed**: No se ha establecido criterios claros e
+- [ ] **Architecture selection criteria agreed**: No se ha establecido criterios claros 
 - [x] **HW platforms identified**: Contacto especifico que alumnos usarían el software a través de laptops Chromebook conectados a internet
-- [x] **Technologies selected**: Se utiliza Docker, React, JavaScript, Css, HTML y GitLab.
+- [x] **Technologies selected**: Se utiliza Docker, React, JavaScript, Css, HTML y GitLab
 - [x] **System boundary known**: Esto se representa en el diagrama de limite del sistema en la wiki
 - [x] **Decisions on system organization made**: Se estableció que sería monolito por el alto acomplamiento entre partes del sistema
-- [x] **Buy, build, reuse decisions made**: El reusó es a través del framework de React y no se comprara software.
-- [ ] **Key technical risks agreed to**: No se ha discutido los riesgos técnicos.
+- [x] **Buy, build, reuse decisions made**: El reusó es a través del framework de React y no se comprara software
+- [ ] **Key technical risks agreed to**: No se ha discutido los riesgos técnicos
 
 ### Work
 
@@ -60,16 +60,16 @@ Estado: **Prepared**
 - [x] **Source of funding clear**: Del tiempo de los desarrolladores
 - [x] **Priority clear**: Desarrollar una aplicación que cumpla con todos los requisitos aunque carezca de un diseño estético
 - [x] **Commitment made**: El equipo se compromete con el trabajo
-- [ ] **Cost and effort estimated**: No se ha estimado, simplemente se realizaban los requisitos.
+- [ ] **Cost and effort estimated**: No se ha estimado, simplemente se realizaban los requisitos
 - [x] **Resource availability understood**: Desarrolladores están listos
 - [ ] **Risk exposure understood**: No se han discutido los riesgos
 - [x] **Acceptance criteria established**: En los criterios de éxito de cada requisito
 - [x] **Sufficiently broken down to start**: En cada requisito se refleja
-- [x] **Tasks identified and prioritized**: Los requisitos son ordenados desde mas a menos prioritario.
-- [x] **Credible plan in place**: El plan es realizar los requisitos a medida que surjan y que cada integrante se asigne el requisito que desee desarrollar.
+- [x] **Tasks identified and prioritized**: Los requisitos son ordenados desde mas a menos prioritario
+- [x] **Credible plan in place**: El plan es realizar los requisitos a medida que surjan y que cada integrante se asigne el requisito que desee desarrollar
 - [x] **Funding in place**: El tiempo de los desarrolladores está listo para trabajar en el software
 - [x] **At least one team member ready**: Todos están listos
-- [x] **Integration points defined**: Ya se tiene definido todos los puntos de integración tanto del mismo sistema, como con Apis entregadas por el cliente.
+- [x] **Integration points defined**: Ya se tiene definido todos los puntos de integración tanto del mismo sistema, como con Apis entregadas por el cliente
 
 ### Way of working
 
@@ -113,7 +113,7 @@ Estado: **Bounded**
 - [x] **Requirements management in place**: A través de GitLab
 - [x] **Prioritization scheme clear**: Por aporte funcional a los objetivos del sistema
 - [x] **Constraints identified & considered**: En cada requisito se identifica y consideran limitaciones
-- [ ] **Assumptions clear**: No se han discutido las suposiciones de forma clara, pero se han hecho de forma implícita al desarrollar.
+- [ ] **Assumptions clear**: No se han discutido las suposiciones de forma clara, pero se han hecho de forma implícita al desarrollar
 
 
 ## Alphas Prioritarios
