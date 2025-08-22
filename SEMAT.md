@@ -127,4 +127,4 @@ Estado: **Bounded**
 |    2    |   Problemas de compatibilidad con dispositivos móviles     | Accesibilidad       |    Medio     |   Alta      |   Realizar pruebas de usabilidad en dispositivos móviles   | Activo y no mitigado    |  Media Alta   |
 |    3    | Fallo en la base de datos que cause pérdida de resultados de ensayos       | Integridad de datos       |  Alto      |   Baja     | Respaldos periódicos       |   No activo     |    Media     |
 |    4    | El cliente pide nuevas funcionalidades durante el desarrollo       | Alcance y cronograma       | Alto       | Baja    |Acuerdos previos de alcance y control de cambios      |    Activo y no mitigado      |   Media      |
-|    5   |        |        |        |        |        |        |        |
+|    5   | Falta de retroalimentación de los usuarios       |  Mejora continua      |  Medio      |   Media     | Encuestas o formularios de feedback       |  Activo y no mitigado      |  Media      |
