@@ -126,5 +126,5 @@ Estado: **Bounded**
 |    1    |Si cambian el formato de la prueba el sitio queda desactualizado                |  Actualización de contenido      | Alto     |  Media      | Monitorear DEMRE, actualización continua         |   Activo y no mitigado      |   Media Alta     |
 |    2    |   Problemas de compatibilidad con dispositivos móviles     | Accesibilidad       |    Medio     |   Alta      |   Realizar pruebas de usabilidad en dispositivos móviles   | Activo y no mitigado    |  Media Alta   |
 |    3    | Fallo en la base de datos que cause pérdida de resultados de ensayos       | Integridad de datos       |  Alto      |   Baja     | Respaldos periódicos       |   No activo     |    Media     |
-|    4    | El cliente pide nuevas funcionalidades durante el desarrollo       | Alto       | Baja       |  Acuerdos previos de alcance y control de cambios      |    Activo y no mitigado    |   Media     |        |
+|    4    | El cliente pide nuevas funcionalidades durante el desarrollo       | Alcance y cronograma       | Alto       | Baja    |Acuerdos previos de alcance y control de cambios      |    Activo y no mitigado      |   Media      |
 |    5   |        |        |        |        |        |        |        |
