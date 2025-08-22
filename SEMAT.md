@@ -27,7 +27,7 @@ Estado:
 
 # Riesgos
 
-| N° | Descripción riesgo | Objetivo Afectado | Impacto | Probabilidad de ocurrencia | Medidas de mitigación | Estado del riesgo |    Exposición |
+| N° | Descripción riesgo  | Objetivo Afectado  | Impacto  | Probabilidad de ocurrencia  | Medidas de mitigación  | Estado del riesgo  |    Exposición  |
 | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
 |        |        |        |        |        |        |        |        |
 |        |        |        |        |        |        |        |        |
