@@ -27,7 +27,7 @@ Estado:
 
 # Riesgos
 
-| N° | Descripción riesgo | header | header | header | header | header |    header |
+| N° | Descripción riesgo | Objetivo Afectado | Impacto | Probabilidad de ocurrencia | Medidas de mitigación | Estado del riesgo |    Exposición |
 | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
 |        |        |        |        |        |        |        |        |
 |        |        |        |        |        |        |        |        |
