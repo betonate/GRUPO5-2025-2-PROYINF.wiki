@@ -124,7 +124,7 @@ Estado: **Bounded**
 | N° | Descripción riesgo  | Objetivo Afectado  | Impacto  | Probabilidad de ocurrencia  | Medidas de mitigación  | Estado del riesgo  |    Exposición  |
 | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
 |    1    |Si cambian el formato de la prueba el sitio queda desactualizado                |  Actualización de contenido      | Alto     |  Media      | Monitorear DEMRE, actualización continua         |   Activo y no mitigado      |   Alta     |
-|    2    |        |        |        |        |        |        |        |
+|    2    |   Problemas de compatibilidad con dispositivos móviles     |        |    Accesibilidad    |   Medio     |   Alta     |    Realizar pruebas de usabilidad en dispositivos móviles    |   Activo y no mitigado     | Media
 |    3    |        |        |        |        |        |        |        |
 |    4    |        |        |        |        |        |        |        |
 |    5   |        |        |        |        |        |        |        |
