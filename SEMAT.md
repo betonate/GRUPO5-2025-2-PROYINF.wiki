@@ -118,6 +118,17 @@ Estado: **Bounded**
 
 ## Alphas Prioritarios
 
+Se hizo la selección de prioridad de estos Alphas, ya que la mayoría de los Alphas que no se mencionan a continuación, no podrían ser completamente abordados sin establecer una estabilidad mayor que la actual, ya que como grupo, consideramos que son una base importante del proyecto. Más aún, por la situación actual de los integrantes y del proyecto.
+
+**Team**: Debido a que un compañero de grupo del semestre pasado se cambió de sede, es que ya no se encuentra en el proyecto. Es por eso, que las medidas de orden, delegación de roles y de tareas se ven severamente modificadas. Además, que si no se tiene una buena organización de roles y de delegaciones, es que no se puede avanzar de manera correcta en todo el protecto.
+
+_Medidas a tomar_: Se discutirá en grupo los roles y delegaciones que tendrá cada integrante, su importancia vital en el grupo. Para que así, se tenga una mejor forma de delegar tareas específicas, haya un trabajo colaborativo en el contexto de las exigencias curriculares que tenga cada integrante, para así tener a futuro un equipo que se entienda de maneras plena, trabaje colaborativamente con sus objetivos claros y sea capaz de enfrentar los problemas de manera cooperativa y consagrada.
+
+
+**Software System**: Si bien, la mayoría del sistema de software está muy avanzado y funcional, el proyecto debe estar enfocado en algún tipo de arquitectura sólida y clara con la que establezca lo ya desarrollado, y no se ha discutido tampoco el o los riesgos que puedan tener estos aspectos a largo plazo.
+
+_Medidas a tomar_: Discutir con el grupo y aclarar la arquitectura como producto final que se quiere poner el software desarrollado hasta el momento, y a la vez se discuturá sobre sus posibles riesgos de esta arquitectura y otros aspectos de software, para así, afinar los detalles del software en base a el foco principal y los requisitos necesarios (además de paso, completar las historias de usuarios pendientes).
+
 
 # Riesgos
 
