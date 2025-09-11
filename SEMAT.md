@@ -9,7 +9,7 @@ Estado: **Represented**
 - [x] **Responsibilities defined**: El contacto responderá dudas de los desarrolladores y explicara que es lo que quiere del software. Los desarrolladores transformarán estas necesidades del cliente en requisitos estructurados y harán código acorde a estos requisitos
 - [x] **Responsibilities agreed**: Contacto y Programadores aceptaron la responsabilidad
 - [x] **Representatives authorized**: El Contacto representa a Empresa de contacto Y Alumnos
-- [ ] **Collaboration approach agreed**: No ha sido posible ya que la comunicacion de momento esta interrumpida
+- [ ] **Collaboration approach agreed**: No ha sido posible ya que la comunicación de momento esta interrumpida
 - [ ] **Way of working supported & respected**: Sin una forma de trabajar acordada no es posible completar este
 
 ### Opportunity
@@ -23,18 +23,18 @@ Estado: **Viable**
 - [x] **Stakeholders’ needs established**: Contacto quiere que alumnos tengan buenos resultados en la PAES
 - [x] **Problems and root causes identified**: Falta de seguimiento de docentes hacia sus alumnos y de facilidades para practicar ensayos PAES
 - [x] **Need for a solution confirmed**: El mismo contacto afirma la necesidad de una solucion a traves del software
-- [x] **At least one solution proposed**: Se propuso el sistema para realizar prubas PAES a traves de la web
+- [x] **At least one solution proposed**: Se propuso el sistema para realizar pruebas PAES a traves de la web
 - [x] **Opportunity value quantified**: En el apartado de objetivos de la wiki se cuantifico el valor
-- [x] **Solution impact understood**: Facilitara las preparación de los alumnos para la prueba PAES, ademas del seguimiento del desempeño académico de los alumnos por parte de los docentes
+- [x] **Solution impact understood**: Facilitara la preparación de los alumnos para la prueba PAES, además del seguimiento del desempeño académico de los alumnos por parte de los docentes
 - [x] **System value understood**: Al mejorar el desempeño de los alumnos en la PAES, los colegios del cliente tendrán mejor clasificación en los resultados PAES
 - [x] **Success criteria clear**: Estos se han definido en cada requisito
 - [x] **Outcomes clear and quantified**: Estos se establecieron en el apartado de objetivos en la wiki
-- [x] **Solution outlined**: A traves de los modelos y prototipos
+- [x] **Solution outlined**: A través de los modelos y prototipos
 - [x] **Solution possible within constraints**: Se establece que es posible la solución con las restricciones del cliente
 - [ ] **Risks acceptable & manageable**: No se ha discutido los riesgos
-- [x] **Solution profitable**: El software desarrollado genera un beneficio para el cliente ya que ayudaria a los colegios que es participe y a los desarrolladores ya que es requisito para el ramo Desarrollo de software
+- [x] **Solution profitable**: El software desarrollado genera un beneficio para el cliente ya que ayuda a los colegios que es participe y a los desarrolladores ya que es requisito para el ramo Desarrollo de software
 - [x] **Reasons to develop solution understood**: Todos tienen claras las razones de desarrollo
-- [ ] **Pursuit viable**: Ya se comenzó el desarrollo, pero en realidad para que sea viable se deberia analizar los riesgos y su manejo en primera instancia
+- [ ] **Pursuit viable**: Ya se comenzó el desarrollo, pero en realidad para que sea viable se debería analizar los riesgos y su manejo en primera instancia
 
 ### Software System
 
@@ -43,9 +43,9 @@ Estado: **Architecture Selected**
 - [ ] **Architecture selection criteria agreed**: No se ha establecido criterios claros 
 - [x] **HW platforms identified**: Contacto especifico que alumnos usarían el software a través de laptops Chromebook conectados a internet
 - [x] **Technologies selected**: Se utiliza Docker, React, JavaScript, Css, HTML y GitLab
-- [x] **System boundary known**: Esto se representa en el diagrama de limite del sistema en la wiki
+- [x] **System boundary known**: Esto se representa en el diagrama de límite del sistema en la wiki
 - [x] **Decisions on system organization made**: Se estableció que sería monolito por el alto acomplamiento entre partes del sistema
-- [x] **Buy, build, reuse decisions made**: El reusó es a través del framework de React y no se comprara software
+- [x] **Buy, build, reuse decisions made**: El reusó es a través del framework de React y no se comprará software
 - [ ] **Key technical risks agreed to**: No se ha discutido los riesgos técnicos
 
 ### Work
@@ -58,14 +58,14 @@ Estado: **Prepared**
 - [x] **Initiator identified**: El Cliente
 - [x] **Accepting stakeholders known**: El Cliente
 - [x] **Source of funding clear**: Del tiempo de los desarrolladores
-- [x] **Priority clear**: Desarrollar una aplicación que cumpla con todos los requisitos aunque carezca de un diseño estético
+- [x] **Priority clear**: Desarrollar una aplicación que cumpla con todos los requisitos, aunque carezca de un diseño estético
 - [x] **Commitment made**: El equipo se compromete con el trabajo
 - [ ] **Cost and effort estimated**: No se ha estimado, simplemente se realizaban los requisitos
 - [x] **Resource availability understood**: Desarrolladores están listos
 - [ ] **Risk exposure understood**: No se han discutido los riesgos
 - [x] **Acceptance criteria established**: En los criterios de éxito de cada requisito
 - [x] **Sufficiently broken down to start**: En cada requisito se refleja
-- [x] **Tasks identified and prioritized**: Los requisitos son ordenados desde mas a menos prioritario
+- [x] **Tasks identified and prioritized**: Los requisitos son ordenados desde más a menos prioritario
 - [x] **Credible plan in place**: El plan es realizar los requisitos a medida que surjan y que cada integrante se asigne el requisito que desee desarrollar
 - [x] **Funding in place**: El tiempo de los desarrolladores está listo para trabajar en el software
 - [x] **At least one team member ready**: Todos están listos
@@ -118,16 +118,16 @@ Estado: **Bounded**
 
 ## Alphas Prioritarios
 
-Se hizo la selección de prioridad de estos Alphas, ya que la mayoría de los Alphas que no se mencionan a continuación, no podrían ser completamente abordados sin establecer una estabilidad mayor que la actual, ya que como grupo, consideramos que son una base importante del proyecto. Más aún, por la situación actual de los integrantes y del proyecto.
+Se hizo la selección de prioridad de estos Alphas, ya que la mayoría de los Alphas que no se mencionan a continuación, no podrían ser completamente abordados sin establecer una estabilidad mayor que la actual, ya que, como grupo, consideramos que son una base importante del proyecto. Más aún, por la situación actual de los integrantes y del proyecto.
 
-**Team**: Debido a que un compañero de grupo del semestre pasado se cambió de sede, es que ya no se encuentra en el proyecto. Es por eso, que las medidas de orden, delegación de roles y de tareas se ven severamente modificadas. Además, que si no se tiene una buena organización de roles y de delegaciones, es que no se puede avanzar de manera correcta en todo el protecto.
+**Team**: Debido a que un compañero de grupo del semestre pasado se cambió de sede, es que ya no se encuentra en el proyecto. Es por eso, que las medidas de orden, delegación de roles y de tareas se ven severamente modificadas. Además, que si no se tiene una buena organización de roles y de delegaciones, es que no se puede avanzar de manera correcta en todo el proyecto.
 
 _Medidas a tomar_: Se discutirá en grupo los roles y delegaciones que tendrá cada integrante, su importancia vital en el grupo. Para que así, se tenga una mejor forma de delegar tareas específicas, haya un trabajo colaborativo en el contexto de las exigencias curriculares que tenga cada integrante, para así tener a futuro un equipo que se entienda de maneras plena, trabaje colaborativamente con sus objetivos claros y sea capaz de enfrentar los problemas de manera cooperativa y consagrada.
 
 
 **Software System**: Si bien, la mayoría del sistema de software está muy avanzado y funcional, el proyecto debe estar enfocado en algún tipo de arquitectura sólida y clara con la que establezca lo ya desarrollado, y no se ha discutido tampoco el o los riesgos que puedan tener estos aspectos a largo plazo.
 
-_Medidas a tomar_: Discutir con el grupo y aclarar la arquitectura como producto final que se quiere poner el software desarrollado hasta el momento, y a la vez se discuturá sobre sus posibles riesgos de esta arquitectura y otros aspectos de software, para así, afinar los detalles del software en base a el foco principal y los requisitos necesarios (además de paso, completar las historias de usuarios pendientes).
+_Medidas a tomar_: Discutir con el grupo y aclarar la arquitectura como producto final que se quiere poner el software desarrollado hasta el momento, y a la vez se discutirá sobre sus posibles riesgos de esta arquitectura y otros aspectos de software, para así, afinar los detalles del software en base a el foco principal y los requisitos necesarios (además de paso, completar las historias de usuarios pendientes).
 
 
 # Riesgos
