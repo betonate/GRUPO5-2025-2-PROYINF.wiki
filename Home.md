@@ -1,4 +1,4 @@
-# Wiki grupo 9
+# Wiki Grupo 5 2025-2
 Secciones de interes del proyecto:
 
 * [Objetivos y criterios de éxito](Objetivos-y-criterios-de-éxito)
