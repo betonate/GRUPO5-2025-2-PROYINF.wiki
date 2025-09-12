@@ -6,3 +6,6 @@
 ### Diagrama de contexto:
 
 ![Diagrama_de_contexto](uploads/f92b65d55c5dd9dd51e12c40fdbe83c4/Diagrama_de_contexto.png)
+
+## INGESOFT:
+<img width="2175" height="1388" alt="Diagrama de contexto" src="https://github.com/user-attachments/assets/92900fef-48ee-4a59-9830-4df9b9fa4aa5" />
