@@ -1,7 +1,7 @@
 ### Actores Relevantes:
-* Estudiante: Realiza ensayos y revisa sus resultados.
-* Docente: Crea preguntas, diseña ensayos y accede a resultados del desempeño de sus propios alumnos.
-* Directivo: Accede a todos los resultados de los alumnos de todos los colegios.
+* Estudiante: Realiza ensayos y revisa sus resultados (INGESOFT): También puede consultar datos historicos de otras instituciones para tomar mejores decisiones.
+* Docente: Crea preguntas, diseña ensayos y accede a resultados del desempeño de sus propios alumnos (INGESOFT): Además de revisar las estadísticas de su curso en cuestión y asignar ensayos mediante la integración con classroom.
+* Directivo: Accede a todos los resultados de los alumnos de todos los colegios (INGESOFT): Junto con las estadísticas y gráficos de las preguntas de los ensayos.
 
 ### Diagrama de contexto:
 
