@@ -15,4 +15,5 @@ Secciones de interes del proyecto:
 ## **2025-2**
 
 *  [Autoevaluación del proyecto](Autoevaluación-del-proyecto)
-*  [PlanningPoker](PlanningPoker)
+
+*  [Planning Poker](Planning-Poker)
