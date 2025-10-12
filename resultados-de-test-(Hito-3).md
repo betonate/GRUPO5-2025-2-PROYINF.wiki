@@ -1,3 +1,4 @@
+<pre><code>
 python : .F.F
 En línea: 1 Carácter: 1
 + python -m unittest discover tests > tests/resultados.txt 2>&1
@@ -36,3 +37,4 @@ Finalizando pruebas para el endpoint de Usuarios.
 Iniciando pruebas para el endpooint de Preguntas
 test_1_crear_pregunta_exitosa: [PASS]
 Finalizando pruebas para el endpoint de Preguntas.
+</code></pre>
