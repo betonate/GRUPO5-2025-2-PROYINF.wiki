@@ -6,8 +6,11 @@ Cargar resultados históricos de la institución de ensayos realizados anteriorm
 Con estas preguntas los alumnos pueden practicar sobre algún contenido en particular de acuerdo a las etiquetas de las preguntas
 
 - Evaluación de resultados: Gráficos en base a tipos de preguntas (etiquetas). Tomado una pregunta, saber porcentajes de respuestas correctas o no.
+
 Gráficos de datos históricos (de estar disponibles).
 
-### análisis del diseño 
+### Cómo estos Concerns Impactan los Atributos de Calidad y las Decisiones de Arquitectura
 
-### Identificación de trade-offs y potenciales riesgos asociados.
+### Análisis de Trade-offs y Riesgos Potenciales
+
+### ¿Qué pasaría si el Diseño NO Abordara estos Concerns?
