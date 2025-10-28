@@ -2,6 +2,6 @@
 
 # Explicación de los concerns
 
-#análisis del diseño 
+# análisis del diseño 
 
-#Identificación de trade-offs y potenciales riesgos asociados.
+# Identificación de trade-offs y potenciales riesgos asociados.
