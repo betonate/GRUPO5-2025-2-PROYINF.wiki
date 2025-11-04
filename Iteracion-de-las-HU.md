@@ -38,3 +38,7 @@ En general en las páginas de los ensayos (Tanto por parte del alumno y del prof
 Por lo que podemos pensar que las API de ambos casos en genera no fueron pensadas con detección de errores humanos en mente, lo cual requeriría de la creación de un sistema o módulo dedicado a este tipo de casos para disminuir los posibles errores humanos para cumplir con el estándar de calidad exigido por el cliente y que las pruebas se acerquen a lo que el MINEDUC considere apropiado.
 
 A modo de conclusión (por esta sección) con lo desarrollado en las HU de los hitos 2 y 3 podemos observar que el desarrollo ha sido consistente, rápido y conciso de realizar los cuales nos acercan a los objetivos principales del proyecto como la creación de ensayos, registro y administración fácil, y revisión de datos históricos para evaluar el desempeño y avance académico de los estudiantes en cara a la PAES
+
+## Rationale:
+HU11: Se añadió que los docentes pueden ver el foro, responder las preguntas e incluso hacer preguntas.
+Con esta mejora, los docentes ahora tienen acceso completo al foro de preguntas de los estudiantes, lo que permite una interacción más fluida y bidireccional. Ya no solo pueden supervisar las dudas que surgen, sino también participar activamente en las conversaciones, aportando retroalimentación, aclaraciones o recursos adicionales.
