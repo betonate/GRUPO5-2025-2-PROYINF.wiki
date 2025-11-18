@@ -4,4 +4,4 @@
 
 -Las pruebas de carga de Apache JMeter fueron realizadas según los criterios y comentarios mencionados en el archivo "comentarios.txt" dentro de la carpeta "loadtest" junto con los gráficos realizados en base a los resultados. Nota: el programa nos dio un problema con el response time graph y se prefirió realizar el mismo grafico que debería soltar mediante Excel en base a los resultados obtenidos y tabla entregados por el programa.
 
--Finalmente se estimaron realizó la reestimación de las HU junto con el análisis solicitado por el enunciado además de los comentarios de cada trabajo realizado.
+-Finalmente se estimaron realizó la reestimación de las HU junto con el análisis solicitado por el enunciado además de los comentarios de cada trabajo realizado. Las reestimaciones como tal se encuentran en Issues y todos los demás detalles y análisis se encuentran en la sección de la wiki llamado: "Reestimación de las HU": https://github.com/betonate/GRUPO5-2025-2-PROYINF/wiki/Reestimaci%C3%B3n-de-las-HU
